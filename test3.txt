@@ -1,3 +1,6 @@
 test3 
 
 pulling file from git to machine 
+
+
+edited the file on the vm
